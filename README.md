@@ -1,3 +1,35 @@
+# My Portfolio — macOS-inspired desktop
+
+An interactive portfolio presented as a browser-based desktop, with a dock, top bar and window manager.
+
+## Features
+
+- Desktop shortcuts for resume preview and projects.
+- Open, close, minimize, maximize and focus application windows.
+- Light/dark theme switching.
+
+## Stack
+
+React 19, Vite 7, Tailwind CSS 4, GSAP, Framer Motion and Lucide React.
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Use `npm run build` for production, `npm run preview` to preview the build and `npm run lint` for ESLint.
+
+## Structure
+
+- `src/App.jsx`: desktop composition and theme state.
+- `src/components/macOS/`: desktop interface components.
+- `src/hooks/useWindowManager.jsx`: window state management.
+- `public/`: static assets.
+
+## Original Vite template notes
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
